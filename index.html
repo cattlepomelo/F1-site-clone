@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>F1</title>
+
+    <!-- MDB icon -->
+    <link rel="icon" href="img/f_logo_icon_248908.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <!-- Google Fonts Roboto -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" />
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+
+    <style>
+      /* ✅ Make background image fixed */
+      .bg-image {
+        background-image: url('https://plus.unsplash.com/premium_photo-1677993185885-985af6b425c4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687');
+        background-attachment: fixed;  /* keeps it in place */
+        background-size: cover;        /* makes it fill the screen */
+        background-position: center;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container-fluid">
+        <button data-mdb-collapse-init class="navbar-toggler" type="button"
+          data-mdb-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <a class="navbar-brand mt-2 mt-lg-0" href="#">
+            <img src="https://images.seeklogo.com/logo-png/33/2/formula-1-logo-png_seeklogo-330361.png" height="50" alt="F1 Logo" />
+          </a>
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+
+            <!-- Teams Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="teamsDropdown" role="button" data-mdb-dropdown-init>
+                Teams
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="teamsDropdown">
+                <li><a class="dropdown-item" href="#redbull">Red Bull Racing</a></li>
+                <li><a class="dropdown-item" href="#mclaren">McLaren</a></li>
+                <li><a class="dropdown-item" href="#ferrari">Ferrari</a></li>
+                <li><a class="dropdown-item" href="#mercedes">Mercedes</a></li>
+                <li><a class="dropdown-item" href="#williams">Williams</a></li>
+                <li><a class="dropdown-item" href="#racingbulls">Racing Bulls</a></li>
+                <li><a class="dropdown-item" href="#astonmartin">Aston Martin</a></li>
+                <li><a class="dropdown-item" href="#haas">Haas</a></li>
+                <li><a class="dropdown-item" href="#kicksauber">Kick Sauber</a></li>
+                <li><a class="dropdown-item" href="#alpine">Alpine</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="#standings">Standings</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar -->
+
+    <!-- Header info section -->
+    <div class="d-flex" style="font-family: fantasy;">
+      <div class="px-4">
+        <p>R21</p>
+        <img src="img/Custom-Icon-Design-2014-World-Cup-Flags-Brazil.512.png" height="23px">
+      </div>
+      <div class="vr vr-blurry" style="height: 80px;"></div>
+      <div class="px-4">
+        <p>07-09 NOV</p>
+        <h3>Brazil Grand Prix</h3>
+      </div>
+    </div>
+
+    <hr class="hr hr-blurry" />
+
+    <!-- ✅ Fixed background section -->
+    <div class="bg-image" id="dashboard">
+      <div class="container" style="margin-top: 15px;">
+        <div class="row justify-content-center align-items-center h-100">
+          <div class="col-10 text-center">
+            <div class="bg-white bg-opacity-75 p-5 rounded-4">
+              <img src="https://media.formula1.com/image/upload/c_fit,h_1200/q_auto/v1740000000/fom-website/2025/Mexico/Winners%20&%20Losers%20DISPLAY%20(3).webp"
+                   width="90%"
+                   style="border-radius: 20px; margin-bottom: 10px; transition: transform 0.3s;"
+                   onmouseover="this.style.transform='scale(1.05)'"
+                   onmouseout="this.style.transform='scale(1)'">
+
+              <h1 class="mb-4">Winner of Mexican Grand Prix:<br>Lando Norris</h1>
+              <hr class="hr hr-blurry" />
+              <h3 style="text-align: left; font-family: fantasy;">Spotlight</h3>
+
+              <!-- Spotlight grid -->
+              <div class="d-flex align-items-start bg-body-tertiary mb-3" style="height: auto; font-family: fantasy;">
+                <div class="col" style="margin-right: 10px;">
+                  <a href="https://www.formula1.com/en/latest/article/6-moments-you-missed-at-the-2025-mexico-city-grand-prix.5JIxKRrLEARq7ISolTmpav">
+                    <img src="https://media.formula1.com/image/upload/t_16by9North/c_fit,w_1584/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243449316.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  6 moments you missed at the 2025 Mexico City Grand Prix
+                </div>
+                <div class="col">
+                  <a href="https://www.formula1.com/en/latest/article/mexico-city-lowdown-all-the-key-moments-as-norris-retakes-the-title-lead-and.22ejaiHWqLrPoIEacXJC57">
+                      <img src="https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_1584/q_auto/v1740000000/fom-website/2025/Mexico/GENERAL%20CROP%20-%202025-10-27T003342.566.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  All the key moments from the Mexico City GP
+                </div>
+                <div class="col" style="margin-left: 10px;">
+                  <a href="https://www.formula1.com/en/latest/article/we-just-threw-it-away-tsunoda-rues-losing-easy-points-in-mexico-city-gp.1q6rjEf3hXtOpV6MBppFN5">
+                                      <img src="https://media.formula1.com/image/upload/c_fit,w_1584/q_auto/v1740000000/fom-website/2025/Mexico/Tsunoda%20Mexico.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  ‘We just threw it away’ – Tsunoda rues losing ‘easy points’ in Mexico
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start bg-body-tertiary mb-3" style="height: auto; font-family: fantasy;">
+                <div class="col" style="margin-right: 10px;">
+                  <a href="https://www.formula1.com/en/latest/article/a-very-bad-day-russell-laments-mercedes-mexico-city-gp-result-as-he.3xmdnShPHjCOMUZrLb2Qky">
+                      <img src="https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_1584/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243485230.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+
+                  Russell criticises Mexico City GP corner cutting
+                </div>
+                <div class="col">
+                  <a href="https://www.formula1.com/en/latest/article/bearman-delighted-with-feel-good-career-best-result-in-crazy-mexico-city-gp.cSzknVuFfRiFsYRp8Z2re">
+                    <img src="https://media.formula1.com/image/upload/c_fit,w_1584/q_auto/v1740000000/fom-website/2025/Mexico/GENERAL%20CROP%20-%202025-10-26T232724.542.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  Bearman delighted with ‘feel-good’ career-best result in Mexico
+                </div>
+                <div class="col" style="margin-left: 10px;">
+                  <a href="https://www.formula1.com/en/video/2025-mexico-city-grand-prix-ride-onboard-with-the-key-players-on-a-dramatic-race-start.1847079601140014867">
+                    <img src="https://media.formula1.com/image/upload/c_fit,w_1584/q_auto/v1740000000/fom-website/2025/Mexico/onboardmexicostart27102025.webp"
+                       style="width: 100%; border-radius: 10px; transition: transform 0.3s;"
+                       onmouseover="this.style.transform='scale(1.05)'"
+                       onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  MUST-SEE: Ride onboard with the key players in dramatic Mexico start
+                </div>
+              </div>
+              <hr class="hr hr-blurry" />
+              <!-- Latest News -->
+              <h2 style="text-align: left; font-family: fantasy; font-weight: bolder;">Latest News</h2>
+            <div style="font-family: fantasy; text-align: left; height: auto;">
+              <div class="row justify-content-center" style="margin-bottom: 10px;">
+                <div class="col-4">
+                  <a href="https://www.formula1.com/en/latest/article/f1-nation-norris-dominates-in-epic-fashion-as-championship-lead-changes.4qAIfKlnDXehtmyTFiDZAK">
+                    <img src="https://media.formula1.com/image/upload/c_fill,w_352/q_auto/v1740000000/fom-website/2025/Mexico/F1N%20MEXICO%20CITY%20GP%20REVIEW%20ARTWORK%2016x9%20.COM.webp" style="width: 100%; border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                </div>
+                <div class="col-4">
+                  <h2>Listen to our Mexico City GP review</h2>
+                </div>
+              </div>
+              <div class="row justify-content-center" style="margin-bottom: 10px;">
+                <div class="col-4">
+                  <a href="https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-mexico-city-2025.6TzDETXsfLV4Z0M8YUPaL3">
+                    <img src="https://media.formula1.com/image/upload/t_16by9North/c_fill,w_352/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243472557.webp" style="width: 100%; border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                </div>
+                <div class="col-4">
+                  <h2>What the teams said – Race day in Mexico City</h2>
+                </div>
+              </div>
+              <div class="row justify-content-center" style="margin-bottom: 10px;">
+                <div class="col-4">
+                  <a href="https://www.formula1.com/en/latest/article/fia-post-race-press-conference-mexico-city-2025.4yZui97EXlHxS2tunEETA9">
+                    <img src="https://media.formula1.com/image/upload/t_16by9Centre/c_fill,w_352/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243485024.webp" style="width: 100%; border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                </div>
+                <div class="col-4">
+                  <h2>FIA post-race press conference – Mexico City</h2>
+                </div>
+              </div>
+              <div class="row justify-content-center">
+                <div class="col-4">
+                  <a href="https://www.formula1.com/en/latest/article/hamilton-assesses-mexico-city-gp-penalty-as-ferrari-label-it-harsh.3E5IqXiCB4ajCJ4G3lyO2D">
+                    <img src="https://media.formula1.com/image/upload/c_fill,w_352/q_auto/v1740000000/fom-website/2025/Mexico/GENERAL%20CROP%20-%202025-10-27T010042.192.webp" style="width: 100%; border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                </div>
+                <div class="col-4">
+                  <h2>Hamilton assesses Mexico penalty as Ferrari label it ‘harsh’</h2>
+                </div>
+              </div>
+            </div>
+              <hr class="hr hr-blurry" />
+              <div style="font-family: fantasy;">
+                <h3 style="text-align: left;">Opening Titles</h3>
+                <video width="100%" height="auto" controls>
+                  <source src="img/New 2025 F1 Opening Titles.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+            </div>
+            <hr class="hr hr-blurry" id="redbull"/>
+            <!-- Teams and drivers -->
+            <div style="font-family: fantasy;">
+              <h2 style="text-align: left;">Teams and Drivers</h2>
+                <!-- RedBull Racing -->
+                <div style="margin-top: 20px;">
+                  <h1>RedBull Racing</h1>
+                  <a href="https://www.formula1.com/en/teams/red-bull-racing">
+                    <img src="https://cdn-8.motorsport.com/images/mgl/Y99JQRbY/s8/red-bull-racing-logo-1.jpg" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/redbullracing/2025redbullracingcarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(3, 4, 75); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/max-verstappen">
+                        <img src="https://media.formula1.com/image/upload/c_lfill,w_314/q_auto/d_common:f1:2025:fallback:driver:2025fallbackdriverright.webp/v1740000000/common/f1/2025/redbullracing/maxver01/2025redbullracingmaxver01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Max Verstappen
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4"style="background-color: rgb(3, 4, 75); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/yuki-tsunoda">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/redbullracing/yuktsu01/2025redbullracingyuktsu01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="mclaren">
+                          Yuki Tsunoda
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--McLaren-->
+                <div>
+                  <h1 style="margin-top: 40px;">McLaren</h1>
+                  <a href="https://www.formula1.com/en/teams/mclaren">
+                    <img src="https://www.performanceracing.com/sites/default/files/styles/article_full/public/2025-06/McLarenRacing-1410x790.jpg?itok=V0VBXbwF" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/mclaren/2025mclarencarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(255, 87, 34); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/lando-norris">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/mclaren/lannor01/2025mclarenlannor01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Lando Norris
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(255, 87, 34); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/oscar-piastri">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/mclaren/oscpia01/2025mclarenoscpia01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="ferrari">
+                          Oscar Piastri
+                        </h2>
+                      </a>
+                    </div>
+                </div>
+                <!--Ferrari-->
+                <div>
+                  <h1 style="margin-top: 40px;">Ferrari</h1>
+                  <a href="https://www.formula1.com/en/teams/ferrari">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/07/Ferrari-Scuderia-Logo.png" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/ferrari/2025ferraricarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(220, 0, 0); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/charles-leclerc">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/ferrari/chalec01/2025ferrarichalec01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Charles Leclerc
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(220, 0, 0); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/lewis-hamilton">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/ferrari/lewham01/2025ferrarilewham01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="mercedes">
+                          Lewis Hamilton
+                        </h2>
+                      </a>
+                    </div>
+                </div>
+                <!--Mercedes-->
+                <div>
+                  <h1 style="margin-top: 40px;">Mercedes</h1>
+                  <a href="https://www.formula1.com/en/teams/mercedes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mercedes_AMG_Petronas_F1_Logo.svg/1024px-Mercedes_AMG_Petronas_F1_Logo.svg.png" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/mercedes/2025mercedescarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(0, 210, 190); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/george-russell">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/mercedes/georus01/2025mercedesgeorus01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          George Russell
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(0, 210, 190); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/kimi-antonelli">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/mercedes/andant01/2025mercedesandant01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="williams">
+                          Kimi Antonelli
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Williams-->
+                <div>
+                  <h1 style="margin-top: 40px;">Williams Racing</h1>
+                  <a href="https://www.formula1.com/en/teams/williams">
+                    <img src="https://images.seeklogo.com/logo-png/41/1/williams-racing-logo-png_seeklogo-410093.png" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/williams/2025williamscarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(0, 51, 153); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/alexander-albon">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/williams/alealb01/2025williamsalealb01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Alexander Albon
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(0, 51, 153); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/carlos-sainz">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/williams/carsai01/2025williamscarsai01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="racingbulls">
+                          Carlos Sainz
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Racing Bulls-->
+                <div>
+                  <h1 style="margin-top: 40px;">Racing Bulls</h1>
+                  <a href="https://www.formula1.com/en/teams/racing-bulls">
+                    <img src="https://cdn.mos.cms.futurecdn.net/HgUd57xGGiDepPKKZ7ocZM.jpg" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/racingbulls/2025racingbullscarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(13, 57, 102); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/isack-hadjar">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/racingbulls/isahad01/2025racingbullsisahad01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Isack Hadjar
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(13, 57, 102); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/liam-lawson">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/racingbulls/lialaw01/2025racingbullslialaw01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="astonmartin">
+                          Liam Lawson
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Aston Martin-->
+                <div>
+                  <h1 style="margin-top: 40px;">Aston Martin</h1>
+                  <a href="https://www.formula1.com/en/teams/aston-martin">
+                    <img src="https://e0.365dm.com/21/01/2048x1152/skysports-aston-martin-f1-2021_5226838.jpg?20210104102348" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/astonmartin/2025astonmartincarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(0, 102, 102); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/fernando-alonso">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/astonmartin/feralo01/2025astonmartinferalo01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Fernando Alonso
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(0, 102, 102); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/lance-stroll">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/astonmartin/lanstr01/2025astonmartinlanstr01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="haas">
+                          Lance Stroll
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Haas-->
+                <div>
+                  <h1 style="margin-top: 40px;">Haas F1 Team</h1>
+                  <a href="https://www.formula1.com/en/teams/haas">
+                    <img src="https://brandlogos.net/wp-content/uploads/2022/10/haas_f1_team-logo_brandlogos.net_dwxn5-512x512.png" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/haas/2025haascarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(179, 34, 0); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/esteban-ocon">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/haas/estoco01/2025haasestoco01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Esteaban Ocon
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(179, 34, 0); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/oliver-bearman">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/haas/olibea01/2025haasolibea01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="kicksauber">
+                          Oliver Bearman
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Kick Sauber-->
+                <div>
+                  <h1 style="margin-top: 40px;">Kick Sauber</h1>
+                  <a href="https://www.formula1.com/en/teams/kick-sauber">
+                    <img src="https://gridsticker.com/cdn/shop/collections/Kick_Sauber.png?v=1741713002" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/kicksauber/2025kicksaubercarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(10, 173, 4); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/nico-hulkenberg">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/kicksauber/nichul01/2025kicksaubernichul01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Nico Hulkenberg
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(10, 173, 4); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/gabriel-bortoleto">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/kicksauber/gabbor01/2025kicksaubergabbor01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="alpine">
+                          Gabriel Bortoleto
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!--Alpine-->
+                <div>
+                  <h1 style="margin-top: 40px;">Alpine</h1>
+                  <a href="https://www.formula1.com/en/teams/alpine">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Alpine_F1_Team_Logo.svg/1200px-Alpine_F1_Team_Logo.svg.png" style="width: 100%; border-radius: 10px; margin-bottom: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  </a>
+                  <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/common/f1/2025/alpine/2025alpinecarright.webp" style="width: 100%">
+                  <div class="row justify-content-evenly" style="margin-top: 20px;">
+                    <div class="col-4" style="background-color: rgb(0, 51, 153); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/pierre-gasly">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/alpine/piegas01/2025alpinepiegas01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;">
+                          Pierre Gasly
+                        </h2>
+                      </a>
+                    </div>
+                    <div class="col-4" style="background-color: rgb(0, 51, 153); border-radius: 10px;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                      <a href="https://www.formula1.com/en/drivers/franco-colapinto">
+                        <img src="https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000000/common/f1/2025/alpine/fracol01/2025alpinefracol01right.webp" style="width: 100%;">
+                        <h2 style="color: white; font-weight: bolder;" id="standings">
+                          Franco Colapinto
+                        </h2>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+            </div>
+            <hr class="hr hr-blurry" />
+            <!--Driver Leadertable-->
+            <div>
+              <h2 style="text-align: left; font-family: fantasy; font-weight: bolder;">2025 Driver Standings</h2> 
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Position</th>
+                    <th scope="col">Driver</th>
+                    <th scope="col">Nationality</th>
+                    <th scope="col">Team</th>
+                    <th scope="col">Points</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">1</th>
+                    <td>Norris</td>
+                    <td>GBR</td>
+                    <td>McLaren</td>
+                    <td>357</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2</th>
+                    <td>Piastri</td>
+                    <td>AUS</td>
+                    <td>McLaren</td>
+                    <td>356</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">3</th>
+                    <td>Verstappen</td>
+                    <td>NED</td>
+                    <td>Red Bull Racing</td>
+                    <td>356</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4</th>
+                    <td>Russel</td>
+                    <td>GBR</td>
+                    <td>Mercedes</td>
+                    <td>258</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">5</th>
+                    <td>Leclerc</td>
+                    <td>MON</td>
+                    <td>Ferrari</td>
+                    <td>210</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6</th>
+                    <td>Hamilton</td>
+                    <td>GBR</td>
+                    <td>Ferrari</td>
+                    <td>146</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7</th>
+                    <td>Antonelli</td>
+                    <td>ITA</td>
+                    <td>Mercedes</td>
+                    <td>97</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">8</th>
+                    <td>Albon</td>
+                    <td>THA</td>
+                    <td>Williams</td>
+                    <td>73</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">9</th>
+                    <td>Hulkenberg</td>
+                    <td>GER</td>
+                    <td>Kick Sauber</td>
+                    <td>41</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">10</th>
+                    <td>Hadjar</td>
+                    <td>FRA</td>
+                    <td>Racing Bulls</td>
+                    <td>39</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">11</th>
+                    <td>Sainz</td>
+                    <td>ESP</td>
+                    <td>Williams</td>
+                    <td>38</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">12</th>
+                    <td>Alonso</td>
+                    <td>ESP</td>
+                    <td>Aston Martin</td>
+                    <td>37</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">13</th>
+                    <td>Bearman</td>
+                    <td>GBR</td>
+                    <td>Haas F1 Team</td>
+                    <td>32</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">14</th>
+                    <td>Stroll</td>
+                    <td>CAN</td>
+                    <td>Aston Martin</td>
+                    <td>32</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">15</th>
+                    <td>Lawson</td>
+                    <td>NZL</td>
+                    <td>Racing Bulls</td>
+                    <td>30</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">16</th>
+                    <td>Ocon</td>
+                    <td>FRA</td>
+                    <td>Haas F1 Team</td>
+                    <td>30</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">17</th>
+                    <td>Tsunoda</td>
+                    <td>JPN</td>
+                    <td>Red Bull Racing</td>
+                    <td>28</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">18</th>
+                    <td>Gasly</td>
+                    <td>FRA</td>
+                    <td>Alpine</td>
+                    <td>20</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">19</th>
+                    <td>Bortoleto</td>
+                    <td>BRA</td>
+                    <td>Kick Sauber</td>
+                    <td>19</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">20</th>
+                    <td>Colapinto</td>
+                    <td>ARG</td>
+                    <td>Alpine</td>
+                    <td>0</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">21</th>
+                    <td>Doohan</td>
+                    <td>AUS</td>
+                    <td>Alpine</td>
+                    <td>0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <hr class="hr hr-blurry" />
+            <!--Teams Standings-->
+            <div>
+              <h2 style="text-align: left; font-family: fantasy; font-weight: bolder;">2025 Constructor Standings</h2> 
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Position</th>
+                    <th scope="col">Team</th>
+                    <th scope="col">Points</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">1</th>
+                    <td>McLaren</td>
+                    <td>713</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2</th>
+                    <td>Ferrari</td>
+                    <td>356</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">3</th>
+                    <td>Mercedes</td>
+                    <td>355</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4</th>
+                    <td>Red Bull Racing</td>
+                    <td>346</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">5</th>
+                    <td>Williams</td>
+                    <td>111</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6</th>
+                    <td>Racing Bulls</td>
+                    <td>72</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7</th>
+                    <td>Aston Martin</td>
+                    <td>69</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">8</th>
+                    <td>Haas F1 Team</td>
+                    <td>62</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">9</th>
+                    <td>Kick Sauber</td>
+                    <td>60</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">10</th>
+                    <td>Alpine</td>
+                    <td id="gallery">20</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <hr class="hr hr-blurry" />
+            <!--Galery-->
+            <div>
+              <h2 style="text-align: left; font-family: fantasy; font-weight: bolder;">Gallery</h2>
+              <div id="carouselExampleCaptions" class="carousel slide" data-mdb-ride="carousel" data-mdb-carousel-init>
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"
+                  ></button>
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="1"
+                    aria-label="Slide 2"
+                  ></button>
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="2"
+                    aria-label="Slide 3"
+                  ></button>
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="3"
+                    aria-label="Slide 4"
+                  ></button>
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="4"
+                    aria-label="Slide 5"
+                  ></button>
+                  <button
+                    type="button"
+                    data-mdb-target="#carouselExampleCaptions"
+                    data-mdb-slide-to="5"
+                    aria-label="Slide 6"
+                  ></button>
+                </div>
+                <div class="carousel-inner" style=".d-block w-100; height: 200px;">
+                  <div class="carousel-item active">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/fom-website/Unlocked2025/discover-unlocked-sep-25.webp" class="d-block w-100" alt="Wild Landscape"/>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/fom-website/manual/Misc/Red%20Box%20Image.webp" class="d-block w-100" alt="Camera"/>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/fom-website/2025/Tech%20Weekly/TECH%20WEEKLY%20V1_RedBull_Mexico27102025%20.webp" class="d-block w-100" alt="Exotic Fruits"/>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243465852.webp" class="d-block w-100" alt="Exotic Fruits"/>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Brazil.webp" class="d-block w-100" alt="Exotic Fruits"/>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Mexico/2243486574.webp" class="d-block w-100" alt="Exotic Fruits"/>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-mdb-target="#carouselExampleCaptions" data-mdb-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-mdb-target="#carouselExampleCaptions" data-mdb-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+            <hr class="hr hr-blurry" />
+            <!--Form-->
+            <div>
+              <h2 style="text-align: left; font-family: fantasy; font-weight: bolder;">Subscribe to our newsletter</h2>
+              <form style="width: 100%;">
+                <!-- Email input -->
+                <div data-mdb-input-init class="form-outline mb-4 justify-content-center">
+                  <input type="email" id="form5Example2" class="form-control" />
+                  <label class="form-label" for="form5Example2">Email address</label>
+                </div>
+
+                <!-- Checkbox -->
+                <div class="form-check d-flex justify-content-center mb-4">
+                  <input
+                    class="form-check-input me-2"
+                    type="checkbox"
+                    value=""
+                    id="form5Example3"
+                    checked
+                  />
+                  <label class="form-check-label" for="form5Example3">
+                    I have read and agree to the terms
+                  </label>
+                </div>
+
+                <!-- Submit button -->
+                <button data-mdb-ripple-init type="button" class="btn btn-primary btn-block mb-4" id="subscribeBtn">Subscribe</button>
+              </form>
+              <!-- Toast -->
+              <div id="toast" style="
+                position: fixed;
+                bottom: 30px;
+                right: 30px;
+                background-color: #28a745;
+                color: white;
+                padding: 14px 22px;
+                border-radius: 10px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.4s ease, transform 0.4s ease;
+                transform: translateY(20px);
+                z-index: 9999;
+              ">
+                ✅ Subscription successful!
+              </div>
+
+              <script>
+                const button = document.getElementById("subscribeBtn");
+                const toast = document.getElementById("toast");
+
+                button.addEventListener("click", () => {
+                  // Show toast
+                  toast.style.opacity = "1";
+                  toast.style.pointerEvents = "auto";
+                  toast.style.transform = "translateY(0)";
+
+                  // Hide after 3 seconds
+                  setTimeout(() => {
+                    toast.style.opacity = "0";
+                    toast.style.pointerEvents = "none";
+                    toast.style.transform = "translateY(20px)";
+                  }, 3000);
+                });
+              </script>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MDB -->
+    <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+  </body>
+</html>
